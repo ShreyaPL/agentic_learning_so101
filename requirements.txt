@@ -1,0 +1,1 @@
+lerobot[feetech] @ git+https://github.com/Seeed-Projects/lerobot.git@d490e472a5d1a207cfe0255caaaf74b6d66e4656
